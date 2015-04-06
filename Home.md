@@ -1,0 +1,6 @@
+
+# Global view
+
+This project's purpose is to provide a software and hardware environment to help developing Home Automation application using Artificial Intelligence and Wireless Sensor Network based on Contiki OS.
+
+The actual project uses the rpl collect app from Contikis OS examples.
